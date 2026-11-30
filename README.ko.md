@@ -236,7 +236,6 @@ Despacer는 [Senternet](https://www.senter.net/?utm_source=github&utm_medium=rea
 - **[StockCar](https://www.stockcar.app/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: 시장이 아닌, 내 포트폴리오의 팟캐스트.
 - **[Fix Siri](https://www.fixsiri.com/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: Hey Siri, do better. Siri의 실패와 Apple의 약속을 출처와 함께 기록합니다.
 - **[BeeReady](https://www.beeready.buzz/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: 생명을 구하는 기술, 한 경기씩.
-- **[SeedMatrix](https://www.seedmatrix.com/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: 모든 품종, 모든 시험, 하나의 명확한 비교.
 
 ## 라이선스
 

@@ -7,8 +7,8 @@ import SwiftUI
 /// mattsenter.com's `projects.data.ts` (as in CommandH), and each summary's
 /// translations from that site's `projects/locales/` (Localization/*.lproj).
 /// Senternet sites are linked at their `/from-despacer` lander (apps link to
-/// landers); CommandH, which has no site, and external-owned BeeReady and
-/// SeedMatrix at their root.
+/// landers); CommandH, which has no site, and external-owned BeeReady at
+/// their roots.
 /// Refresh this list when the lineup changes.
 struct OtherProjectsView: View {
     private struct Project: Identifiable {
@@ -51,9 +51,6 @@ struct OtherProjectsView: View {
         Project(name: "BeeReady",
                 summary: String(localized: "Lifesaving skills, one game at a time."),
                 url: "https://www.beeready.buzz", image: "beeready"),
-        Project(name: "SeedMatrix",
-                summary: String(localized: "Every variety, every trial, one clear comparison."),
-                url: "https://www.seedmatrix.com", image: "seedmatrix"),
     ]
 
     private let columns = [GridItem(.flexible(), spacing: 14),

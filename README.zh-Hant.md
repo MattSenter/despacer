@@ -236,7 +236,6 @@ Despacer 是 [Senternet](https://www.senter.net/?utm_source=github&utm_medium=re
 - **[StockCar](https://www.stockcar.app/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**：你的投資組合 Podcast，而不是大盤的。
 - **[Fix Siri](https://www.fixsiri.com/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**：Hey Siri, do better. 有憑有據的 Siri 失誤與 Apple 承諾紀錄。
 - **[BeeReady](https://www.beeready.buzz/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**：一局一局，學會救命技能。
-- **[SeedMatrix](https://www.seedmatrix.com/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**：每個品種，每項試驗，一目瞭然的比較。
 
 ## 授權條款
 

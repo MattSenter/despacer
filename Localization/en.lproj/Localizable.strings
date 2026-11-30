@@ -7,7 +7,7 @@
 
   Do not translate: Despacer, Claude Code, Codex, Matt Senter, Senternet,
   Senternet LLC, other app names (CommandH, Weatherling, Burly, Comoji,
-  Premail, Highwire, StockCar, Orgabot, Fix Siri, BeeReady, SeedMatrix),
+  Premail, Highwire, StockCar, Orgabot, Fix Siri, BeeReady),
   Slack, :emoji:, Cmd+H, "Hey Siri, do better.", or keyboard glyphs such as ⌘.
   Never use an em dash in a translation.
 
@@ -117,9 +117,6 @@
 
 /* Text in the Preferences window. */
 "Every link, in the right browser profile." = "Every link, in the right browser profile.";
-
-/* Text in the Preferences window. */
-"Every variety, every trial, one clear comparison." = "Every variety, every trial, one clear comparison.";
 
 /* Recent fixes: the copy was found word for word in session history. */
 "Exact match" = "Exact match";

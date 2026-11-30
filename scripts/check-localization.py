@@ -36,7 +36,7 @@ FORMAT = re.compile(r"%(?:\d+\$)?[@dDuUxXoOfeEgGcCsSpaAF%]")
 # Names that must survive translation untouched wherever the English has them.
 PROTECTED = ["Despacer", "Claude Code", "Codex", "Matt Senter", "Senternet", "Cmd+H", "Slack",
              ":emoji:", "CommandH", "Weatherling", "Burly", "Comoji", "Premail", "Highwire",
-             "StockCar", "Orgabot", "Fix Siri", "BeeReady", "SeedMatrix", "Hey Siri, do better."]
+             "StockCar", "Orgabot", "Fix Siri", "BeeReady", "Hey Siri, do better."]
 PROTECTED_RENAMED = {}
 # Keys whose translation may legitimately equal the English in some language.
 MAY_MATCH_ENGLISH = {"Version", "Version %@", "System", "Copyright © 2026 %@",

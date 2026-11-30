@@ -2,8 +2,8 @@ import Foundation
 
 /// Links from Despacer to other Senternet sites, tagged so each site can tell
 /// the visit came from this app. Senternet-owned sites are linked at their
-/// `/from-despacer` lander; CommandH (no site) and external ones (BeeReady,
-/// SeedMatrix) at the root.
+/// `/from-despacer` lander; CommandH (no site) and external ones (BeeReady)
+/// at the root.
 enum OutboundLink {
     static func url(_ base: String, campaign: String, content: String) -> URL? {
         guard var components = URLComponents(string: base) else { return nil }

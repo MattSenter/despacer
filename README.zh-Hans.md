@@ -236,7 +236,6 @@ Despacer 是 [Senternet](https://www.senter.net/?utm_source=github&utm_medium=re
 - **[StockCar](https://www.stockcar.app/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**：一档关于你持仓的播客，而不是关于大盘。
 - **[Fix Siri](https://www.fixsiri.com/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**：Hey Siri, do better. 有据可查的 Siri 失误与 Apple 承诺记录。
 - **[BeeReady](https://www.beeready.buzz/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**：救命的本事，一场比赛一场比赛地教。
-- **[SeedMatrix](https://www.seedmatrix.com/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**：每个品种、每次试验，一份清晰的对比。
 
 ## 许可证
 

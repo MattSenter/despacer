@@ -236,7 +236,6 @@ Despacer is one of several products [Matt Senter](https://www.mattsenter.com/?ut
 - **[StockCar](https://www.stockcar.app/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: A podcast of your portfolio, not the market.
 - **[Fix Siri](https://www.fixsiri.com/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: Hey Siri, do better. A sourced record of Siri failures and Apple’s promises.
 - **[BeeReady](https://www.beeready.buzz/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: Lifesaving skills, one game at a time.
-- **[SeedMatrix](https://www.seedmatrix.com/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: Every variety, every trial, one clear comparison.
 
 ## License
 

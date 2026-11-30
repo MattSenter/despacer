@@ -236,7 +236,6 @@ Despacerは、[Senternet](https://www.senter.net/?utm_source=github&utm_medium=r
 - **[StockCar](https://www.stockcar.app/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: 市場ではなく、あなたのポートフォリオのポッドキャスト。
 - **[Fix Siri](https://www.fixsiri.com/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: Hey Siri, do better. Siri の失敗と Apple の約束を、出典つきで記録。
 - **[BeeReady](https://www.beeready.buzz/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: 命を救う技術を、一試合ずつ。
-- **[SeedMatrix](https://www.seedmatrix.com/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: すべての品種、すべての試験を、ひとつの明快な比較に。
 
 ## ライセンス
 
