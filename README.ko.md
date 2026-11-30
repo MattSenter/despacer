@@ -233,6 +233,7 @@ Despacer는 [Senternet](https://www.senter.net/?utm_source=github&utm_medium=rea
 - **[Orgabot](https://www.orga.bot/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: 에이전트만이 아니라 일 전체를 조율하세요.
 - **[Premail](https://www.premail.pro/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: 받은 편지함을 지킵니다.
 - **[Highwire](https://www.highwire.news/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: 헤드라인 너머를 보세요.
+- **[Rashguard](https://www.rashguard.app/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: 게시하기 전에 확인하세요. 내 Reddit 활동과 커뮤니티 규칙을 나란히 보여 줍니다.
 - **[StockCar](https://www.stockcar.app/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: 시장이 아닌, 내 포트폴리오의 팟캐스트.
 - **[Fix Siri](https://www.fixsiri.com/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: Hey Siri, do better. Siri의 실패와 Apple의 약속을 출처와 함께 기록합니다.
 - **[BeeReady](https://www.beeready.buzz/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: 생명을 구하는 기술, 한 경기씩.

@@ -7,7 +7,7 @@
 
   Do not translate: Despacer, Claude Code, Codex, Matt Senter, Senternet,
   Senternet LLC, other app names (CommandH, Weatherling, Burly, Comoji,
-  Premail, Highwire, StockCar, Orgabot, Fix Siri, BeeReady),
+  Premail, Highwire, StockCar, Orgabot, Fix Siri, BeeReady, Rashguard),
   Slack, :emoji:, Cmd+H, "Hey Siri, do better.", or keyboard glyphs such as ⌘.
   Never use an em dash in a translation.
 
@@ -150,6 +150,9 @@
 
 /* Text in the Preferences window. */
 "Kept in memory only, and gone when Despacer quits." = "Conservées uniquement en mémoire, et effacées quand vous quittez Despacer.";
+
+/* Text in the Preferences window. */
+"Know before you post: your Reddit activity and a community’s rules, side by side." = "Sachez avant de publier : votre activité Reddit et les règles d’une communauté, côte à côte.";
 
 /* Text in the Preferences window. */
 "Lifesaving skills, one game at a time." = "Des gestes qui sauvent, un match à la fois.";

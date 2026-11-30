@@ -233,6 +233,7 @@ Despacer 是 [Senternet](https://www.senter.net/?utm_source=github&utm_medium=re
 - **[Orgabot](https://www.orga.bot/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**：統籌整份工作，而不只是 AI 代理。
 - **[Premail](https://www.premail.pro/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**：守護你的收件匣。
 - **[Highwire](https://www.highwire.news/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**：看透頭條背後。
+- **[Rashguard](https://www.rashguard.app/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**：發文之前先了解：並排查看你的 Reddit 動態和社群規則。
 - **[StockCar](https://www.stockcar.app/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**：你的投資組合 Podcast，而不是大盤的。
 - **[Fix Siri](https://www.fixsiri.com/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**：Hey Siri, do better. 有憑有據的 Siri 失誤與 Apple 承諾紀錄。
 - **[BeeReady](https://www.beeready.buzz/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**：一局一局，學會救命技能。

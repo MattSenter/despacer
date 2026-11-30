@@ -233,6 +233,7 @@ O Despacer é um dos vários produtos que [Matt Senter](https://www.mattsenter.c
 - **[Orgabot](https://www.orga.bot/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: Orquestrar o trabalho, não apenas os agentes.
 - **[Premail](https://www.premail.pro/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: Sua caixa de entrada, defendida.
 - **[Highwire](https://www.highwire.news/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: Enxergar além das manchetes.
+- **[Rashguard](https://www.rashguard.app/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: Saiba antes de postar: sua atividade no Reddit e as regras de uma comunidade, lado a lado.
 - **[StockCar](https://www.stockcar.app/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: Um podcast da sua carteira, não do mercado.
 - **[Fix Siri](https://www.fixsiri.com/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: Hey Siri, do better. Um registro com fontes das falhas da Siri e das promessas da Apple.
 - **[BeeReady](https://www.beeready.buzz/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: Habilidades que salvam vidas, um jogo de cada vez.
