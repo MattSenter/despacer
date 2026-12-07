@@ -51,7 +51,16 @@ curl --fail --location --retry 3 --connect-timeout 10 --max-time 120 --output pr
 
 ## Installation
 
-Pour l’instant, Despacer s’installe en le compilant à partir du code source. Cela prend environ une minute.
+**[Télécharger Despacer](https://github.com/MattSenter/despacer/releases/latest/download/Despacer.zip)**. Gratuit, signé et notarisé par Apple, il fonctionne nativement sur les Mac Apple silicon et Intel.
+
+1. Ouvrez le fichier `Despacer.zip` téléchargé pour le décompresser, puis glissez **Despacer** dans votre dossier Applications.
+2. Ouvrez Despacer. La fenêtre Réglages apparaît. Dans **Système**, activez **Ouvrir avec la session** pour que Despacer soit toujours prêt.
+
+C’est tout. Copiez vos commandes depuis Claude Code ou Codex comme d’habitude, puis collez-les.
+
+### Compiler à partir du code source
+
+Vous préférez le compiler vous-même ? Cela prend environ une minute.
 
 1. Installez les outils en ligne de commande d’Apple si vous ne les avez pas déjà :
    ```sh
@@ -64,9 +73,6 @@ Pour l’instant, Despacer s’installe en le compilant à partir du code source
    ./build.sh --install
    ```
    Cette commande compile `Despacer.app`, la copie dans votre dossier Applications et l’ouvre.
-3. La fenêtre Réglages apparaît. Dans **Système**, activez **Ouvrir avec la session** pour que Despacer soit toujours prêt.
-
-C’est tout. Copiez vos commandes depuis Claude Code ou Codex comme d’habitude, puis collez-les.
 
 ## Utiliser Despacer
 
@@ -137,7 +143,7 @@ Despacer ne répare que le texte portant le retrait de 2 espaces qu’affichent 
 Ouvrez Despacer depuis votre dossier Applications. La fenêtre Réglages apparaît, et vous pouvez réactiver l’icône dans **Système**.
 
 **Ouvrir avec la session ne reste pas activé.**
-macOS n’autorise l’ouverture avec la session que pour les apps situées à un emplacement stable. Vérifiez que Despacer se trouve dans votre dossier Applications (`./build.sh --install` l’y place), puis réactivez le réglage.
+macOS n’autorise l’ouverture avec la session que pour les apps situées à un emplacement stable. Vérifiez que Despacer se trouve dans votre dossier Applications, puis réactivez le réglage.
 
 ## Fonctionnement
 
@@ -200,6 +206,7 @@ Despacer est disponible en anglais, allemand, espagnol, français, japonais, cor
 | `Localization/<lang>.lproj/` | Les chaînes de l’app dans chaque langue (l’anglais est la source) |
 | `README.<lang>.md`, `PRIVACY.<lang>.md` | La documentation traduite |
 | `scripts/check-localization.py` | Échoue s’il manque une chaîne ou un document dans une langue |
+| `scripts/release.sh` | Compile, signe, notarise et compresse la version téléchargeable |
 | `Tools/make-icon.swift` | Génère l’icône de l’app |
 
 Les tickets et les pull requests sont les bienvenus, surtout les copies coupées que les règles de retour à la ligne corrigent mal.

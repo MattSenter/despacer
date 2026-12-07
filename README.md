@@ -51,7 +51,16 @@ curl --fail --location --retry 3 --connect-timeout 10 --max-time 120 --output pr
 
 ## Install
 
-Despacer is currently installed by building it from source. It takes about a minute.
+**[Download Despacer](https://github.com/MattSenter/despacer/releases/latest/download/Despacer.zip)**. It's free, signed and notarized by Apple, and runs natively on Apple silicon and Intel Macs.
+
+1. Open the downloaded `Despacer.zip` to unzip it, then drag **Despacer** to your Applications folder.
+2. Open Despacer. The Preferences window appears. Under **System**, turn on **Open at login** so Despacer is always ready.
+
+That's it. Copy commands from Claude Code or Codex the way you normally do, and paste them.
+
+### Build from source
+
+Prefer to build it yourself? It takes about a minute.
 
 1. Install Apple's command line tools if you don't have them:
    ```sh
@@ -64,9 +73,6 @@ Despacer is currently installed by building it from source. It takes about a min
    ./build.sh --install
    ```
    This builds `Despacer.app`, copies it to your Applications folder, and opens it.
-3. The Preferences window appears. Under **System**, turn on **Open at login** so Despacer is always ready.
-
-That's it. Copy commands from Claude Code or Codex the way you normally do, and paste them.
 
 ## Using Despacer
 
@@ -137,7 +143,7 @@ Despacer only repairs text with the 2-space indent that Claude Code and Codex pr
 Open Despacer from your Applications folder. The Preferences window appears, and you can turn the icon back on under **System**.
 
 **Open at login doesn't stay on.**
-macOS only allows apps in a stable location to open at login. Make sure Despacer is in your Applications folder (`./build.sh --install` puts it there), then turn the setting on again.
+macOS only allows apps in a stable location to open at login. Make sure Despacer is in your Applications folder, then turn the setting on again.
 
 ## How it works
 
@@ -200,6 +206,7 @@ Despacer ships in English, German, Spanish, French, Japanese, Korean, Brazilian 
 | `Localization/<lang>.lproj/` | The app's strings in each language (English is the source) |
 | `README.<lang>.md`, `PRIVACY.<lang>.md` | Translated docs |
 | `scripts/check-localization.py` | Fails if any language is missing a string or doc |
+| `scripts/release.sh` | Builds, signs, notarizes and zips the downloadable release |
 | `Tools/make-icon.swift` | Renders the app icon |
 
 Issues and pull requests are welcome, especially broken copies the wrap rules get wrong.

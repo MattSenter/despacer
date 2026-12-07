@@ -51,7 +51,16 @@ curl --fail --location --retry 3 --connect-timeout 10 --max-time 120 --output pr
 
 ## 설치
 
-현재 Despacer는 소스에서 직접 빌드해 설치합니다. 1분 정도 걸립니다.
+**[Despacer 다운로드](https://github.com/MattSenter/despacer/releases/latest/download/Despacer.zip)**. 무료이며, Apple의 서명과 공증을 받았고, Apple 실리콘과 Intel Mac에서 네이티브로 실행됩니다.
+
+1. 다운로드한 `Despacer.zip`을 열어 압축을 풀고 **Despacer**를 응용 프로그램 폴더로 드래그합니다.
+2. Despacer를 엽니다. 설정 윈도우가 나타납니다. **시스템**에서 **로그인 시 열기**를 켜 두면 Despacer가 항상 준비되어 있습니다.
+
+이제 끝입니다. 평소처럼 Claude Code나 Codex에서 명령어를 복사해 붙여넣으면 됩니다.
+
+### 소스에서 빌드하기
+
+직접 빌드하고 싶다면 1분 정도 걸립니다.
 
 1. Apple 명령어 라인 도구가 없다면 설치합니다.
    ```sh
@@ -64,9 +73,6 @@ curl --fail --location --retry 3 --connect-timeout 10 --max-time 120 --output pr
    ./build.sh --install
    ```
    `Despacer.app`을 빌드해 응용 프로그램 폴더에 복사한 뒤 실행합니다.
-3. 설정 윈도우가 나타납니다. **시스템**에서 **로그인 시 열기**를 켜 두면 Despacer가 항상 준비되어 있습니다.
-
-이제 끝입니다. 평소처럼 Claude Code나 Codex에서 명령어를 복사해 붙여넣으면 됩니다.
 
 ## Despacer 사용하기
 
@@ -137,7 +143,7 @@ Despacer는 Claude Code와 Codex가 출력하는 2칸 들여쓰기가 있는 텍
 응용 프로그램 폴더에서 Despacer를 여세요. 설정 윈도우가 나타나면 **시스템**에서 아이콘을 다시 켤 수 있습니다.
 
 **로그인 시 열기가 계속 꺼집니다.**
-macOS는 고정된 위치에 있는 앱만 로그인 시 열 수 있게 허용합니다. Despacer가 응용 프로그램 폴더에 있는지 확인한 뒤(`./build.sh --install`을 사용하면 그곳에 설치됩니다) 설정을 다시 켜세요.
+macOS는 고정된 위치에 있는 앱만 로그인 시 열 수 있게 허용합니다. Despacer가 응용 프로그램 폴더에 있는지 확인한 뒤 설정을 다시 켜세요.
 
 ## 작동 원리
 
@@ -200,6 +206,7 @@ Despacer는 영어, 독일어, 스페인어, 프랑스어, 일본어, 한국어,
 | `Localization/<lang>.lproj/` | 각 언어의 앱 문자열(영어가 원본) |
 | `README.<lang>.md`, `PRIVACY.<lang>.md` | 번역된 문서 |
 | `scripts/check-localization.py` | 문자열이나 문서가 빠진 언어가 있으면 실패 |
+| `scripts/release.sh` | 다운로드용 릴리스를 빌드, 서명, 공증하고 압축 |
 | `Tools/make-icon.swift` | 앱 아이콘을 렌더링 |
 
 이슈와 풀 리퀘스트를 환영합니다. 특히 줄바꿈 규칙이 잘못 고친 끊긴 복사 내용을 알려 주시면 큰 도움이 됩니다.
