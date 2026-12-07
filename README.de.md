@@ -51,7 +51,16 @@ curl --fail --location --retry 3 --connect-timeout 10 --max-time 120 --output pr
 
 ## Installation
 
-Despacer wird derzeit installiert, indem du es aus dem Quellcode kompilierst. Das dauert etwa eine Minute.
+**[Despacer herunterladen](https://github.com/MattSenter/despacer/releases/latest/download/Despacer.zip)**. Kostenlos, von Apple signiert und notarisiert, läuft nativ auf Macs mit Apple Silicon und Intel.
+
+1. Öffne die heruntergeladene `Despacer.zip`, um sie zu entpacken, und zieh **Despacer** in deinen Ordner „Programme“.
+2. Öffne Despacer. Das Einstellungsfenster erscheint. Schalte unter **System** die Option **Bei der Anmeldung öffnen** ein, damit Despacer immer bereit ist.
+
+Das war's. Kopiere Befehle aus Claude Code oder Codex wie gewohnt und setze sie ein.
+
+### Aus dem Quellcode kompilieren
+
+Lieber selbst kompilieren? Das dauert etwa eine Minute.
 
 1. Installiere Apples Befehlszeilentools, falls du sie noch nicht hast:
    ```sh
@@ -64,9 +73,6 @@ Despacer wird derzeit installiert, indem du es aus dem Quellcode kompilierst. Da
    ./build.sh --install
    ```
    Dadurch wird `Despacer.app` erstellt, in deinen Ordner „Programme“ kopiert und geöffnet.
-3. Das Einstellungsfenster erscheint. Schalte unter **System** die Option **Bei der Anmeldung öffnen** ein, damit Despacer immer bereit ist.
-
-Das war's. Kopiere Befehle aus Claude Code oder Codex wie gewohnt und setze sie ein.
 
 ## Despacer verwenden
 
@@ -137,7 +143,7 @@ Despacer repariert nur Text mit der Einrückung von 2 Leerzeichen, die Claude Co
 Öffne Despacer aus deinem Ordner „Programme“. Das Einstellungsfenster erscheint, und du kannst das Symbol unter **System** wieder einschalten.
 
 **„Bei der Anmeldung öffnen“ bleibt nicht eingeschaltet.**
-macOS erlaubt das Öffnen bei der Anmeldung nur für Apps an einem festen Ort. Stelle sicher, dass Despacer in deinem Ordner „Programme“ liegt (`./build.sh --install` legt es dort ab), und schalte die Einstellung dann erneut ein.
+macOS erlaubt das Öffnen bei der Anmeldung nur für Apps an einem festen Ort. Stelle sicher, dass Despacer in deinem Ordner „Programme“ liegt, und schalte die Einstellung dann erneut ein.
 
 ## So funktioniert es
 
@@ -200,6 +206,7 @@ Despacer gibt es auf Englisch, Deutsch, Spanisch, Französisch, Japanisch, Korea
 | `Localization/<lang>.lproj/` | Die Strings der App in jeder Sprache (Englisch ist die Quelle) |
 | `README.<lang>.md`, `PRIVACY.<lang>.md` | Übersetzte Dokumentation |
 | `scripts/check-localization.py` | Schlägt fehl, wenn einer Sprache ein String oder ein Dokument fehlt |
+| `scripts/release.sh` | Kompiliert, signiert, notarisiert und packt das herunterladbare Release |
 | `Tools/make-icon.swift` | Rendert das App-Symbol |
 
 Issues und Pull Requests sind willkommen, vor allem zerstückelte Kopien, die die Umbruchregeln falsch behandeln.

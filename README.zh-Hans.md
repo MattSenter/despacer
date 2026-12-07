@@ -51,7 +51,16 @@ curl --fail --location --retry 3 --connect-timeout 10 --max-time 120 --output pr
 
 ## 安装
 
-目前需要从源代码构建来安装 Despacer，大约只需一分钟。
+**[下载 Despacer](https://github.com/MattSenter/despacer/releases/latest/download/Despacer.zip)**。免费，经过 Apple 签名和公证，在 Apple 芯片和 Intel 芯片的 Mac 上原生运行。
+
+1. 打开下载的 `Despacer.zip` 进行解压，然后将 **Despacer** 拖到“应用程序”文件夹。
+2. 打开 Despacer。 随后会出现设置窗口。在 **系统** 下打开 **登录时打开**，让 Despacer 随时待命。
+
+就这么简单。像平常一样从 Claude Code 或 Codex 复制命令，然后粘贴即可。
+
+### 从源代码构建
+
+想自己构建？大约只需一分钟。
 
 1. 如果还没有安装 Apple 的命令行工具，请先安装：
    ```sh
@@ -64,9 +73,6 @@ curl --fail --location --retry 3 --connect-timeout 10 --max-time 120 --output pr
    ./build.sh --install
    ```
    这会构建 `Despacer.app`，将它拷贝到“应用程序”文件夹并打开。
-3. 随后会出现设置窗口。在 **系统** 下打开 **登录时打开**，让 Despacer 随时待命。
-
-就这么简单。像平常一样从 Claude Code 或 Codex 复制命令，然后粘贴即可。
 
 ## 使用 Despacer
 
@@ -137,7 +143,7 @@ Despacer 只会修复带有 Claude Code 和 Codex 所输出的 2 个空格缩进
 从“应用程序”文件夹打开 Despacer。设置窗口会出现，你可以在 **系统** 下重新打开图标。
 
 **“登录时打开”总是保持不住。**
-macOS 只允许位于固定位置的 App 在登录时打开。请确保 Despacer 位于“应用程序”文件夹中（`./build.sh --install` 会把它放在那里），然后再次打开该设置。
+macOS 只允许位于固定位置的 App 在登录时打开。请确保 Despacer 位于“应用程序”文件夹中，然后再次打开该设置。
 
 ## 工作原理
 
@@ -200,6 +206,7 @@ Despacer 提供英语、德语、西班牙语、法语、日语、韩语、巴�
 | `Localization/<lang>.lproj/` | App 在各语言中的字符串（英语为源语言） |
 | `README.<lang>.md`, `PRIVACY.<lang>.md` | 文档译本 |
 | `scripts/check-localization.py` | 任何语言缺少字符串或文档时报错 |
+| `scripts/release.sh` | 构建、签名、公证并打包可下载的版本 |
 | `Tools/make-icon.swift` | 渲染 App 图标 |
 
 欢迎提交 issue 和拉取请求，尤其是换行规则处理错误的断行复制内容。

@@ -51,7 +51,16 @@ curl --fail --location --retry 3 --connect-timeout 10 --max-time 120 --output pr
 
 ## Instalação
 
-Por enquanto, o Despacer é instalado compilando o código-fonte. Leva cerca de um minuto.
+**[Baixe o Despacer](https://github.com/MattSenter/despacer/releases/latest/download/Despacer.zip)**. É grátis, assinado e notarizado pela Apple, e roda nativamente em Macs com Apple silicon e Intel.
+
+1. Abra o `Despacer.zip` baixado para descompactá-lo e arraste o **Despacer** para a sua pasta Aplicativos.
+2. Abra o Despacer. A janela Ajustes aparece. Em **Sistema**, ative **Abrir ao iniciar sessão** para que o Despacer esteja sempre pronto.
+
+Pronto. Copie comandos do Claude Code ou do Codex como você sempre faz, e cole.
+
+### Compilar a partir do código-fonte
+
+Prefere compilar você mesmo? Leva cerca de um minuto.
 
 1. Instale as ferramentas de linha de comando da Apple, se ainda não as tiver:
    ```sh
@@ -64,9 +73,6 @@ Por enquanto, o Despacer é instalado compilando o código-fonte. Leva cerca de 
    ./build.sh --install
    ```
    Isso compila o `Despacer.app`, copia o app para a sua pasta Aplicativos e o abre.
-3. A janela Ajustes aparece. Em **Sistema**, ative **Abrir ao iniciar sessão** para que o Despacer esteja sempre pronto.
-
-Pronto. Copie comandos do Claude Code ou do Codex como você sempre faz, e cole.
 
 ## Como usar o Despacer
 
@@ -137,7 +143,7 @@ O Despacer só repara texto com o recuo de 2 espaços que o Claude Code e o Code
 Abra o Despacer pela pasta Aplicativos. A janela Ajustes aparece, e você pode reativar o ícone em **Sistema**.
 
 **Abrir ao iniciar sessão não fica ativado.**
-O macOS só permite abrir ao iniciar sessão apps que estejam em um local estável. Verifique se o Despacer está na sua pasta Aplicativos (o `./build.sh --install` o coloca lá) e ative o ajuste de novo.
+O macOS só permite abrir ao iniciar sessão apps que estejam em um local estável. Verifique se o Despacer está na sua pasta Aplicativos e ative o ajuste de novo.
 
 ## Como funciona
 
@@ -200,6 +206,7 @@ O Despacer está disponível em inglês, alemão, espanhol, francês, japonês, 
 | `Localization/<lang>.lproj/` | Os textos do app em cada idioma (o inglês é o original) |
 | `README.<lang>.md`, `PRIVACY.<lang>.md` | Documentação traduzida |
 | `scripts/check-localization.py` | Falha se faltar um texto ou documento em algum idioma |
+| `scripts/release.sh` | Compila, assina, notariza e compacta a versão para download |
 | `Tools/make-icon.swift` | Gera o ícone do app |
 
 Issues e pull requests são bem-vindos, principalmente cópias quebradas que as regras de quebra não corrigem direito.

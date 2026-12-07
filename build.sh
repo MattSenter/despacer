@@ -1,6 +1,7 @@
 #!/bin/zsh
 # Builds build/Despacer.app (ad-hoc signed). Pass --install to copy it to
-# /Applications and open it. The despacer command line tool and the tests are
+# /Applications and open it. ARCHS="arm64 x86_64" builds a universal app
+# (scripts/release.sh does); the default is this Mac's architecture only. The despacer command line tool and the tests are
 # the Swift package: `swift build`, `swift test`.
 set -euo pipefail
 cd "${0:A:h}"
@@ -27,8 +28,14 @@ cp -R Resources/other-projects "$APP/Contents/Resources/other-projects"
 # CFBundleLocalizations lists the same languages.
 cp -R Localization/*.lproj "$APP/Contents/Resources/"
 # One module: the app and the fixing engine it shares with the command line tool.
-swiftc -O -swift-version 5 -target "$(uname -m)-apple-macos14.0" -module-name Despacer \
-  -o "$APP/Contents/MacOS/Despacer" App/*.swift Sources/DespacerCore/*.swift
+SLICES=()
+for arch in ${=ARCHS:-$(uname -m)}; do
+  swiftc -O -swift-version 5 -target "$arch-apple-macos14.0" -module-name Despacer \
+    -o "build/Despacer-$arch" App/*.swift Sources/DespacerCore/*.swift
+  SLICES+=("build/Despacer-$arch")
+done
+lipo -create "${SLICES[@]}" -output "$APP/Contents/MacOS/Despacer"
+rm -f "${SLICES[@]}"
 codesign --force --sign - "$APP"
 echo "Built $APP"
 

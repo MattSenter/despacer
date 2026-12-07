@@ -51,7 +51,16 @@ curl --fail --location --retry 3 --connect-timeout 10 --max-time 120 --output pr
 
 ## インストール
 
-Despacerは現在、ソースからビルドしてインストールします。1分ほどで終わります。
+**[Despacerをダウンロード](https://github.com/MattSenter/despacer/releases/latest/download/Despacer.zip)**。無料で、Appleの署名と公証を受けており、Appleシリコン搭載MacとIntel搭載Macでネイティブに動作します。
+
+1. ダウンロードした`Despacer.zip`を開いて展開し、**Despacer**をアプリケーションフォルダにドラッグします。
+2. Despacerを開きます。 設定ウインドウが表示されます。**システム**で**ログイン時に開く**をオンにしておくと、Despacerがいつでも使える状態になります。
+
+これで完了です。いつもどおりにClaude CodeやCodexからコマンドをコピーして、ペーストしてください。
+
+### ソースからビルドする
+
+自分でビルドしたい場合は、次の手順で1分ほどで終わります。
 
 1. Appleのコマンドラインツールがない場合は、インストールします:
    ```sh
@@ -64,9 +73,6 @@ Despacerは現在、ソースからビルドしてインストールします。
    ./build.sh --install
    ```
    `Despacer.app`がビルドされ、アプリケーションフォルダにコピーされて、起動します。
-3. 設定ウインドウが表示されます。**システム**で**ログイン時に開く**をオンにしておくと、Despacerがいつでも使える状態になります。
-
-これで完了です。いつもどおりにClaude CodeやCodexからコマンドをコピーして、ペーストしてください。
 
 ## Despacerの使い方
 
@@ -137,7 +143,7 @@ Despacerが修復するのは、Claude CodeとCodexが出力する2スペース�
 アプリケーションフォルダからDespacerを開いてください。設定ウインドウが表示されるので、**システム**でアイコンを再びオンにできます。
 
 **「ログイン時に開く」がオンのままになりません。**
-macOSでは、決まった場所にあるアプリしかログイン時に開けません。Despacerがアプリケーションフォルダにあることを確認してから（`./build.sh --install`を使えばそこに入ります）、もう一度設定をオンにしてください。
+macOSでは、決まった場所にあるアプリしかログイン時に開けません。Despacerがアプリケーションフォルダにあることを確認してから、もう一度設定をオンにしてください。
 
 ## 仕組み
 
@@ -200,6 +206,7 @@ Despacerは、英語、ドイツ語、スペイン語、フランス語、日本
 | `Localization/<lang>.lproj/` | 各言語のアプリの文字列（英語がソース） |
 | `README.<lang>.md`, `PRIVACY.<lang>.md` | 翻訳されたドキュメント |
 | `scripts/check-localization.py` | 文字列やドキュメントが欠けている言語があると失敗します |
+| `scripts/release.sh` | ダウンロード版をビルド、署名、公証してZIPにまとめます |
 | `Tools/make-icon.swift` | アプリアイコンを描画します |
 
 IssueやPull Requestを歓迎します。特に、折り返しルールが正しく直せなかった分割コピーの報告をお待ちしています。
