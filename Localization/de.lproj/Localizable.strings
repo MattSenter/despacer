@@ -7,7 +7,7 @@
 
   Do not translate: Despacer, Claude Code, Codex, Matt Senter, Senternet,
   Senternet LLC, other app names (CommandH, Weatherling, Burly, Comoji,
-  Premail, Highwire, StockCar, Orgabot, Fix Siri, BeeReady, Rashguard),
+  Premail, Highwire, Orgabot, Fix Siri, BeeReady, Rashguard),
   Slack, :emoji:, Cmd+H, "Hey Siri, do better.", or keyboard glyphs such as ⌘.
   Never use an em dash in a translation.
 
@@ -18,9 +18,6 @@
   Every key here must exist in every other .lproj, and every string the app
   shows must be a key here: scripts/check-localization.py enforces both.
 */
-
-/* Text in the Preferences window. */
-"A podcast of your portfolio, not the market." = "Ein Podcast über dein Depot, nicht über den Markt.";
 
 /* Settings sidebar tab and pane title. */
 "About" = "Über";

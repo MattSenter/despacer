@@ -241,7 +241,6 @@ Despacer is one of several products [Matt Senter](https://www.mattsenter.com/?ut
 - **[Premail](https://www.premail.pro/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: Your inbox, defended.
 - **[Highwire](https://www.highwire.news/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: See beyond the headlines.
 - **[Rashguard](https://www.rashguard.app/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: Know before you post: your Reddit activity and a community’s rules, side by side.
-- **[StockCar](https://www.stockcar.app/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: A podcast of your portfolio, not the market.
 - **[Fix Siri](https://www.fixsiri.com/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: Hey Siri, do better. A sourced record of Siri failures and Apple’s promises.
 - **[BeeReady](https://www.beeready.buzz/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: Lifesaving skills, one game at a time.
 

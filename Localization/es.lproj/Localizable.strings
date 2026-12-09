@@ -7,7 +7,7 @@
 
   Do not translate: Despacer, Claude Code, Codex, Matt Senter, Senternet,
   Senternet LLC, other app names (CommandH, Weatherling, Burly, Comoji,
-  Premail, Highwire, StockCar, Orgabot, Fix Siri, BeeReady, Rashguard),
+  Premail, Highwire, Orgabot, Fix Siri, BeeReady, Rashguard),
   Slack, :emoji:, Cmd+H, "Hey Siri, do better.", or keyboard glyphs such as ⌘.
   Never use an em dash in a translation.
 
@@ -19,9 +19,6 @@
   shows must be a key here: scripts/check-localization.py enforces both.
 */
 
-
-/* Text in the Preferences window. */
-"A podcast of your portfolio, not the market." = "Un pódcast de tu cartera, no del mercado.";
 
 /* Settings sidebar tab and pane title. */
 "About" = "Acerca de";

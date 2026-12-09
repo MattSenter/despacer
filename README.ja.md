@@ -241,7 +241,6 @@ Despacerは、[Senternet](https://www.senter.net/?utm_source=github&utm_medium=r
 - **[Premail](https://www.premail.pro/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: 受信トレイを、守る。
 - **[Highwire](https://www.highwire.news/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: 見出しの向こう側を見る。
 - **[Rashguard](https://www.rashguard.app/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: 投稿する前に確認を。あなたの Reddit での活動とコミュニティのルールを並べて表示します。
-- **[StockCar](https://www.stockcar.app/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: 市場ではなく、あなたのポートフォリオのポッドキャスト。
 - **[Fix Siri](https://www.fixsiri.com/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: Hey Siri, do better. Siri の失敗と Apple の約束を、出典つきで記録。
 - **[BeeReady](https://www.beeready.buzz/?utm_source=github&utm_medium=readme&utm_campaign=despacer&utm_content=other-projects)**: 命を救う技術を、一試合ずつ。
 
